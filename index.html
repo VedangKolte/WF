@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chess Master</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar" aria-label="Main Navigation">
+            <div class="logo">♟ Chess Master</div>
+            <button class="menu-icon" type="button" onclick="toggleMenu()" aria-label="Toggle Menu">
+              </button>
+            <ul class="nav-links" id="menu">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#features">Play &amp; Learn</a></li>
+                <li><a href="#features">Tournaments</a></li>
+                <li><a href="#cta">Join</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <button class="login-btn" type="button" onclick="loginAlert()">Login</button>
+                <button class="signup-btn" type="button" onclick="signupAlert()">Sign Up</button>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="hero" id="hero">
+            <div class="hero-text">
+                <h1>Play Chess Online</h1>
+                <p>Learn, practice, and compete with players around the world.</p>
+                <div class="time-options">
+                    <button type="button" onclick="selectTime('10 min')">10 min</button>
+                    <button type="button" onclick="selectTime('5 min')">5 min</button>
+                    <button type="button" onclick="selectTime('30 min')">30 min</button>
+                </div>
+                <button class="start-btn" type="button" onclick="playNow()">Start Game</button>
+            </div>
+            <div class="hero-board">
+                <img src="Images/chess-assets.jpg" alt="Chessboard game preview" class="chess-board-img">
+            </div>
+        </section>
+        <section class="features" id="features">
+            <h2>Features</h2>
+            <div class="cards">
+                <article class="card">
+                    <h3>♟ Play Online</h3>
+                    <p>Challenge players worldwide in live or daily matches.</p>
+                </article>
+                <article class="card">
+                    <h3>🧩 Puzzles</h3>
+                    <p>Sharpen your tactics and pattern recognition every day.</p>
+                </article>
+                <article class="card">
+                    <h3>📘 Lessons</h3>
+                    <p>Learn openings, endgames, and core chess strategies.</p>
+                </article>
+                <article class="card">
+                    <h3>🏆 Tournaments</h3>
+                    <p>Compete in events, climb the leaderboard, and win rewards.</p>
+                </article>
+            </div>
+        </section>
+        <section class="cta" id="cta">
+            <h2>Ready To Become A Chess Champion?</h2>
+            <p>Join today and start your chess journey.</p>
+            <button type="button" onclick="signupAlert()">Join Now</button>
+        </section>
+    </main>
+    <footer>
+        <p>
+            <a href="#hero">About</a> |
+            <a href="#features">Features</a> |
+            <a href="#cta">Support</a>
+        </p>
+        <p>Follow us: YouTube | Instagram | X</p>
+        <p>© 2026 Chess Master. All rights reserved.</p>
+    </footer>
+    <script src="JS/script.js"></script>
+</body>
+</html>
